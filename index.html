@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word格式网页生成器</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Word格式网页生成器</h1>
+            <p>从Word文档复制内容，粘贴到下方编辑区，自动保留原始格式</p>
+        </header>
+        
+        <div class="editor-container">
+            <div class="editor-section">
+                <h2>编辑区域</h2>
+                <div id="editor" contenteditable="true" placeholder="在此粘贴从Word复制的内容..."></div>
+                <div class="button-group">
+                    <button id="previewBtn">预览网页</button>
+                    <button id="saveBtn">保存HTML文件</button>
+                    <button id="clearBtn">清空内容</button>
+                </div>
+            </div>
+            
+            <div class="preview-section">
+                <h2>预览区域</h2>
+                <div id="preview"></div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>提示：粘贴内容后，可进行必要的调整，然后点击预览或保存按钮</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
